@@ -40,7 +40,7 @@ run_one() {
 
   logfile="${dir}/run_all_performance.$(date '+%Y%m%d-%H%M%S').log"
   echo "==> Running ${script} (log: ${logfile})..."
-  (cd "${dir}" && ./run_all_performance.sh) 2>&1 | tee "${logfile}"
+  (cd "${dir}" && CPU_PIN_MODE=single PIN_CORES=2 ./run_all_performance.sh) 2>&1 | tee "${logfile}"
 
   echo "==> $(date '+%F %T') ${name} done."
 }
