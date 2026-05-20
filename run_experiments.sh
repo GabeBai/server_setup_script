@@ -1,6 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# Kaggle credentials for libcsv's CORD-19 metadata.csv download.
+# WARNING: hardcoded — anyone with access to this repo can read them.
+# Rotate at https://www.kaggle.com/settings if this repo becomes public or
+# the key is otherwise exposed.
+export KAGGLE_USERNAME="${KAGGLE_USERNAME:-personalbai}"
+export KAGGLE_KEY="${KAGGLE_KEY:-b4a436c9b9504353cfd0e7681beaeda7}"
+
 WORK_DIR="${WORK_DIR:-${HOME}/repo}"
 
 REPOS=(
