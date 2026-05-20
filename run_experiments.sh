@@ -4,8 +4,8 @@ set -euo pipefail
 WORK_DIR="${WORK_DIR:-${HOME}/repo}"
 
 REPOS=(
-  "git@github.com:davsec-lab/cjson_perfassure_result.git"
   "git@github.com:davsec-lab/libcsv_perfassure_result.git"
+  "git@github.com:davsec-lab/cjson_perfassure_result.git"
   "git@github.com:davsec-lab/libbmp_result.git"
 )
 
